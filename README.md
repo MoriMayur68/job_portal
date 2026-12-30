@@ -92,6 +92,6 @@ Contributions are what make the open-source community such an amazing place to l
 
 ## Contact
 
-Dharmesh Pambhar - [GitHub](https://github.com/dharmeshpambhar)
+Dharmesh Pambhar - [GitHub](https://github.com/MoriMayur68)
 
-Project Link: [https://github.com/dharmeshpambhar/CareerConnect-Job-Portal](https://github.com/dharmeshpambhar/CareerConnect-Job-Portal)
+Project Link: (https://github.com/MoriMayur68/job_portal)
